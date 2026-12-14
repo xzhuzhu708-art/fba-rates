@@ -3,7 +3,7 @@
   "effectiveFrom": "2026-09-01",
   "source": "本工作台内置两套口径（服装/玩具 2026 测算表）",
   "note": "由 sync_rates.py 自动生成，未发现异常",
-  "generatedAt": "2026-12-14 14:58",
+  "generatedAt": "2026-12-14 17:44",
   "caliber": "clothing",
   "sites": [
     {
