@@ -1,0 +1,6 @@
+{
+  "_说明": "来源配置。json_feeds 最可靠；pages 是兜底的正则抽取，抽不到会自动跳过。",
+  "default_caliber": "toy",
+  "json_feeds": [],
+  "pages": []
+}
